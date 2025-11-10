@@ -1,7 +1,7 @@
 <!-- OVERLAPPING FOOT GRAPHIC (separate element, not in header) -->
 
 <h1 align="center" style="font-size:3.2rem;letter-spacing:2px;font-family:'Georgia',serif;font-weight:900;color:#fff;margin-bottom:0;">
-  Akhlaque Nabi
+  Abdul Ali
 </h1>
 <!-- HEADER: Logo and Name at top, huge gap between them -->
 <br>
@@ -11,9 +11,9 @@
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/i-Akhlaque?label=Followers&color=36BCF7&style=flat-square" />
-  <img src="https://img.shields.io/github/stars/i-Akhlaque?label=Stars&color=F7C873&style=flat-square" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=i-Akhlaque.i-Akhlaque" />
+  <img src="https://img.shields.io/github/followers/AbdulAliii?label=Followers&color=36BCF7&style=flat-square" />
+  <img src="https://img.shields.io/github/stars/AbdulAliii?label=Stars&color=F7C873&style=flat-square" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=AbdulAliii.AbdulAliii" />
   <img src="https://img.shields.io/badge/India-FF3F3F?style=flat-square" />
 </p>
 
@@ -40,10 +40,10 @@
 <!-- CONTACT SECTION: Modern Buttons -->
 <h2 align="center">🌐 Connect With Me</h2>
 <p align="center">
-  <a href="mailto:akhlaquenabi333@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/akhlaque-nabi-201a922a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/Akhlaque_nabi"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://discord.com/users/i.akhlaq3"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="mailto:abdulali@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/abdul-ali/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/AbdulAli"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://discord.com/users/abdul.ali"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
 
 ---
@@ -51,13 +51,13 @@
 <!-- STATS SECTION -->
 <h2 align="center">📊 GitHub Stats & Achievements</h2>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=i-Akhlaque&theme=dark&hide_border=true&border_radius=7&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulAliii&theme=dark&hide_border=true&border_radius=7&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=i-Akhlaque&show_icons=true&theme=dark&hide_title=true&count_private=true&border_radius=7&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdulAliii&show_icons=true&theme=dark&hide_title=true&count_private=true&border_radius=7&hide_border=true" alt="GitHub Stats" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-Akhlaque&langs_count=8&layout=compact&theme=dark&border_radius=7&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulAliii&langs_count=8&layout=compact&theme=dark&border_radius=7&hide_border=true" alt="Top Languages" />
   <br>
-  <img src="https://github-profile-trophy.vercel.app/?username=i-Akhlaque&theme=darkhub&no-frame=true&margin-w=10&margin-h=15" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=AbdulAliii&theme=darkhub&no-frame=true&margin-w=10&margin-h=15" alt="GitHub Trophies" />
 </p>
 
 ---
